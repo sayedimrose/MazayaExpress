@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand green (matches AppColors.brand700) used to tint notification
+         icons/labels on Android. -->
+    <color name="notification_accent">#1B4332</color>
+</resources>

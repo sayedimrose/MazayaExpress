@@ -1,0 +1,22 @@
+Privacy Policy — Mazaya Express
+
+Mazaya Express ("we" or "us") is a grocery shopping app by Hyper Mazaya.
+
+What we collect: your name, email, phone number, delivery address, location (only when you use address/map features), and your order details.
+
+Why we collect it: to create your account, verify your phone, deliver your orders, and show your saved addresses and current location.
+
+Location: we only access your location with your permission, to detect or select your delivery address. You can turn it off anytime in device settings.
+
+Third parties: we use trusted services for SMS verification (OTP), maps/geocoding, and online payments. They only receive what is needed for their job.
+
+Sharing: we do not sell your data. We only share it as needed to provide the service or when required by law.
+
+Security & retention: we protect your data and keep it as long as your account is active or as required by law. You can request deletion.
+
+Your rights: you can access, correct, or delete your information at any time.
+
+Contact:
+Hyper Mazaya
+Email: support@mazayahyper.com
+Website: https://hypermazaya.com

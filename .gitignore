@@ -26,5 +26,9 @@ Homestead.yaml
 # Too large for GitHub (hard 100 MB/file limit)
 MazayaEcommerce.zip
 /additional_files/mob_ecom.sql
-/public/products-images/
-/release/
+
+# Large binary folders - keep folder (via .gitkeep), exclude contents (copy manually)
+/public/products-images/*
+!/public/products-images/.gitkeep
+/release/*
+!/release/.gitkeep

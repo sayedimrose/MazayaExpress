@@ -32,3 +32,4 @@ MazayaEcommerce.zip
 !/public/products-images/.gitkeep
 /release/*
 !/release/.gitkeep
+mobile/releases/
